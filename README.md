@@ -25,6 +25,7 @@
 | 🌍 **Global Trading Sessions Indicator** | Highlights **Tokyo, London, and New York** sessions to visualize overlapping markets and volatility zones |
 | 💹 **Multi-Trader** | Electron desktop app that fires orders across multiple Bybit accounts simultaneously, with AES-256-GCM encrypted API keys, JWT auth, and risk-based position sizing — built with **NestJS + React + MongoDB** |
 | 🧩 **[New Tab](https://github.com/NVB20/new-tab)** | Chrome extension that turns the new tab page into a personal dashboard: speed-dial tiles in groups and folders, a drag-and-resize widget layout, live markets (crypto, indexes, commodities, FX), GitHub activity, sports scores, weather, tasks and countdowns — **vanilla JavaScript + Manifest V3**, no build step, no server, everything stays in your Chrome profile |
+| 🧠 **[DevOps Internal RAG](https://github.com/NVB20/devops-ai)** | Agentic RAG copilot for on-call engineers: a **LangGraph** router sends each question to a Troubleshooting or Knowledge agent, which searches 30 internal runbooks via **pgvector** semantic search and answers with citations. Live SSE-streamed architecture view, Whisper voice input, top-1 retrieval tests — **Python + FastAPI + Postgres/pgvector + OpenRouter**, shipped with **Docker Compose** and DB-aware health checks |
 
 ---
 
