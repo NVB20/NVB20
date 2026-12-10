@@ -1,8 +1,6 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Hey+%F0%9F%91%8B+I%27m+Niv+Berlin;Software+Developer+%7C+Cloud+Architect;AWS+Certified+Solutions+Architect;Always+tinkering%2C+always+learning+%F0%9F%94%A7" alt="Typing SVG" />
-</div>
-
-<br/>
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="kubectl describe engineer niv-berlin" />
+</p>
 
 <div align="center">
   <img src="https://img.shields.io/badge/AWS-Certified_Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS cert" />
@@ -12,20 +10,61 @@
 
 <br/>
 
-> 🏗️ Building resilient cloud-native systems through automation, infrastructure as code, and continuous delivery.
+> 🏗️ I build resilient cloud-native systems — and then automate myself out of babysitting them.
 
 ---
 
-## 🚀 Featured Projects
+## 🧠 Flagship: [DevOps Internal RAG](https://github.com/NVB20/devops-ai)
 
-| Project | Description |
-|--------|-------------|
-| 🤖 **WhatsApp Selenium Bot** | Dockerized automation connecting **Google Sheets** with **WhatsApp Web** using **Python + Selenium + VNC** for real-time monitoring and data collection |
-| 📈 **R-Levels Indicator** | TradingView indicator that automatically plots entry, stop loss, and profit targets for clear **risk-to-reward visualization** |
-| 🌍 **Global Trading Sessions Indicator** | Highlights **Tokyo, London, and New York** sessions to visualize overlapping markets and volatility zones |
-| 💹 **Multi-Trader** | Electron desktop app that fires orders across multiple Bybit accounts simultaneously, with AES-256-GCM encrypted API keys, JWT auth, and risk-based position sizing — built with **NestJS + React + MongoDB** |
-| 🧩 **[New Tab](https://github.com/NVB20/new-tab)** | Chrome extension that turns the new tab page into a personal dashboard: speed-dial tiles in groups and folders, a drag-and-resize widget layout, live markets (crypto, indexes, commodities, FX), GitHub activity, sports scores, weather, tasks and countdowns — **vanilla JavaScript + Manifest V3**, no build step, no server, everything stays in your Chrome profile |
-| 🧠 **[DevOps Internal RAG](https://github.com/NVB20/devops-ai)** | Agentic RAG copilot for on-call engineers: a **LangGraph** router sends each question to a Troubleshooting or Knowledge agent, which searches 30 internal runbooks via **pgvector** semantic search and answers with citations. Live SSE-streamed architecture view, Whisper voice input, top-1 retrieval tests — **Python + FastAPI + Postgres/pgvector + OpenRouter**, shipped with **Docker Compose** and DB-aware health checks |
+An on-call copilot that answers *"why is the payments pod crash-looping?"* with a cited answer from your own runbooks.
+
+<p align="center">
+  <img src="assets/rag-architecture.svg" width="100%" alt="DevOps RAG architecture" />
+</p>
+
+---
+
+## 🚀 More things I've shipped
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧩 [New Tab](https://github.com/NVB20/new-tab)
+Your new tab, as a dashboard: speed-dial groups and folders, drag-and-resize widgets, live markets, GitHub activity, sports, weather, tasks and countdowns.
+
+`JavaScript` `Manifest V3` `no build` `no server`
+
+</td>
+<td width="50%" valign="top">
+
+### 💹 Multi-Trader
+Electron desktop app that fires one order across many Bybit accounts at once, with risk-based position sizing.
+
+`NestJS` `React` `MongoDB` `AES-256-GCM` `JWT`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 WhatsApp Selenium Bot
+Dockerized bridge between Google Sheets and WhatsApp Web for real-time monitoring and data collection.
+
+`Python` `Selenium` `Docker` `VNC`
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 TradingView Indicators
+**R-Levels** plots entry, stop and targets for instant risk-to-reward.<br/>
+**Global Sessions** shades Tokyo / London / New York overlaps.
+
+`Pine Script`
+
+</td>
+</tr>
+</table>
 
 ---
 
