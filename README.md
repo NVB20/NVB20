@@ -28,7 +28,7 @@ An on-call copilot that answers *"why is the payments pod crash-looping?"* with 
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🧩 [New Tab](https://github.com/NVB20/new-tab)
 Your new tab, as a dashboard: speed-dial groups and folders, drag-and-resize widgets, live markets, GitHub activity, sports, weather, tasks and countdowns.
@@ -36,17 +36,7 @@ Your new tab, as a dashboard: speed-dial groups and folders, drag-and-resize wid
 `JavaScript` `Manifest V3` `no build` `no server`
 
 </td>
-<td width="50%" valign="top">
-
-### 💹 Multi-Trader
-Electron desktop app that fires one order across many Bybit accounts at once, with risk-based position sizing.
-
-`NestJS` `React` `MongoDB` `AES-256-GCM` `JWT`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🤖 WhatsApp Selenium Bot
 Dockerized bridge between Google Sheets and WhatsApp Web for real-time monitoring and data collection.
@@ -54,7 +44,7 @@ Dockerized bridge between Google Sheets and WhatsApp Web for real-time monitorin
 `Python` `Selenium` `Docker` `VNC`
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 📈 TradingView Indicators
 **R-Levels** plots entry, stop and targets for instant risk-to-reward.<br/>
@@ -98,16 +88,6 @@ Dockerized bridge between Google Sheets and WhatsApp Web for real-time monitorin
   <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" height="40" alt="jenkins" title="Jenkins"/>
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" height="40" alt="argocd" title="ArgoCD"/>
-</div>
-
----
-
-## 🔥 Stats
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nvb20&theme=tokyonight&hide_border=false" height="165" alt="streak stats" />
-  &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nvb20&theme=tokyonight" height="165" alt="top languages by repo" />
 </div>
 
 ---
